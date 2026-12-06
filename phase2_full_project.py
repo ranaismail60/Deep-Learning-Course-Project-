@@ -24,7 +24,7 @@ Original file is located at
 ## 1. Setup
 """
 
-!pip -q install gensim sentence-transformers sentencepiece
+
 
 import os, re, glob, json, hashlib, random, time, warnings, itertools, math, zipfile, shutil, subprocess, sys
 import numpy as np
@@ -162,7 +162,7 @@ def embed_e5(texts, batch_size=32):
     return E
 E_e5 = get_embeddings("e5_base", E5_NAME, texts, embed_e5)
 
-!pip install gensim
+
 
 from gensim.models import Word2Vec
 W2V_DIM = 300
